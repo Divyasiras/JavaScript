@@ -1,6 +1,6 @@
 function Addition(A,B)
 {
-    return A+B;
+    return A+B; 
 }
 
 function main()
